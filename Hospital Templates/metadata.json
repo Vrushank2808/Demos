@@ -1,0 +1,8 @@
+{
+  "name": "HealthCore Enterprise Doctor/Clinic Platform",
+  "description": "A multi-tier medical platform featuring an acquisition landing page, a full-authority website, and an enterprise-grade clinic management system with AI integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

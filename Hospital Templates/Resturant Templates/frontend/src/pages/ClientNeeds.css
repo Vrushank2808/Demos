@@ -1,0 +1,396 @@
+/* Client Needs Page Styles */
+
+.client-needs {
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.needs-hero {
+  position: relative;
+  padding: 180px 0 100px;
+  overflow: hidden;
+}
+
+.needs-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.needs-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.needs-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg,
+      rgba(26, 26, 46, 0.95) 0%,
+      rgba(42, 157, 143, 0.85) 100%);
+}
+
+.needs-hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: var(--white);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-xl);
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.needs-hero-content h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.needs-hero-content p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+/* Services Section */
+.services-section {
+  padding: 100px 0;
+  background: var(--white);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.service-card {
+  background: var(--secondary-cream);
+  border-radius: var(--radius-lg);
+  padding: 35px;
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+}
+
+.service-card:hover {
+  background: var(--white);
+  border-color: var(--gray-light);
+  box-shadow: var(--shadow-xl);
+}
+
+.service-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.service-title {
+  font-size: 1.3rem;
+  color: var(--dark);
+  margin-bottom: 15px;
+}
+
+.service-description {
+  color: var(--gray);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.service-features {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+.service-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  color: var(--gray-dark);
+  font-size: 0.9rem;
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: gap 0.3s ease;
+}
+
+.service-link:hover {
+  gap: 12px;
+}
+
+/* How It Works */
+.how-it-works {
+  padding: 100px 0;
+  background: var(--secondary-cream);
+}
+
+.steps-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+  min-width: 200px;
+  position: relative;
+}
+
+.step-number {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-primary);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow-md);
+}
+
+.step-content h3 {
+  font-size: 1.15rem;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.step-content p {
+  color: var(--gray);
+  font-size: 0.9rem;
+}
+
+.step-connector {
+  position: absolute;
+  top: 35px;
+  right: -50%;
+  width: 80%;
+  height: 3px;
+  background: var(--gradient-primary);
+  opacity: 0.3;
+  z-index: 0;
+}
+
+/* Dietary Section */
+.dietary-section {
+  padding: 100px 0;
+  background: var(--white);
+}
+
+.dietary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.dietary-text {
+  color: var(--gray);
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.dietary-options {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dietary-item {
+  display: flex;
+  gap: 18px;
+  padding: 20px;
+  background: var(--secondary-cream);
+  border-radius: var(--radius-md);
+  transition: all 0.3s ease;
+}
+
+.dietary-item:hover {
+  background: var(--white);
+  box-shadow: var(--shadow-md);
+  transform: translateX(10px);
+}
+
+.dietary-icon {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-secondary);
+  color: var(--white);
+  border-radius: var(--radius-md);
+}
+
+.dietary-item h4 {
+  font-size: 1.05rem;
+  color: var(--dark);
+  margin-bottom: 5px;
+}
+
+.dietary-item p {
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+.dietary-image {
+  position: relative;
+}
+
+.dietary-image img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+}
+
+.dietary-badge {
+  position: absolute;
+  bottom: 30px;
+  left: -30px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 25px;
+  background: var(--gradient-secondary);
+  color: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+}
+
+.dietary-badge span {
+  font-weight: 600;
+}
+
+/* CTA Section */
+.needs-cta {
+  padding: 80px 0;
+  background: var(--dark);
+}
+
+.cta-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 50px 60px;
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.15), rgba(244, 162, 97, 0.1));
+  border: 1px solid rgba(255, 107, 53, 0.3);
+  border-radius: var(--radius-xl);
+}
+
+.cta-box .cta-content {
+  flex: 1;
+}
+
+.cta-box h2 {
+  font-size: 1.8rem;
+  color: var(--white);
+  margin-bottom: 12px;
+}
+
+.cta-box p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.cta-box .cta-actions {
+  display: flex;
+  gap: 15px;
+  flex-shrink: 0;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dietary-grid {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .dietary-image {
+    order: -1;
+    max-width: 500px;
+    margin: 0 auto;
+  }
+
+  .cta-box {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .cta-box .cta-actions {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .needs-hero {
+    padding: 150px 0 80px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .steps-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .step-connector {
+    display: none;
+  }
+
+  .dietary-badge {
+    left: 20px;
+    bottom: 20px;
+  }
+
+  .cta-box {
+    padding: 35px 25px;
+  }
+
+  .cta-box .cta-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+}

@@ -1,0 +1,558 @@
+/* Offers Page Styles */
+
+.offers-page {
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.offers-hero {
+  position: relative;
+  padding: 180px 0 100px;
+  overflow: hidden;
+}
+
+.offers-hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.offers-hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.offers-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg,
+      rgba(155, 93, 229, 0.95) 0%,
+      rgba(241, 91, 181, 0.85) 100%);
+}
+
+.offers-hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: var(--white);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.offers-hero-content h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  margin-bottom: 20px;
+}
+
+.offers-hero-content p {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+/* Flash Deals */
+.flash-deals {
+  padding: 80px 0;
+  background: linear-gradient(135deg, var(--dark) 0%, var(--dark-light) 100%);
+}
+
+.flash-header {
+  margin-bottom: 40px;
+}
+
+.flash-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.flash-title h2 {
+  color: var(--white);
+  font-size: 1.8rem;
+}
+
+.flash-icon {
+  color: var(--accent-yellow);
+  animation: pulse 1s ease-in-out infinite;
+}
+
+.flash-live {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  background: var(--primary-red);
+  color: var(--white);
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.flash-header p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1rem;
+}
+
+.flash-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.flash-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.flash-image {
+  position: relative;
+  height: 160px;
+}
+
+.flash-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.flash-timer {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  background: rgba(0, 0, 0, 0.8);
+  color: var(--accent-yellow);
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: var(--radius-xl);
+}
+
+.flash-content {
+  padding: 20px;
+}
+
+.flash-content h3 {
+  font-size: 1.1rem;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.flash-pricing {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.flash-original {
+  font-size: 1rem;
+  color: var(--gray);
+  text-decoration: line-through;
+}
+
+.flash-discounted {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--primary-orange);
+}
+
+/* Main Offers */
+.main-offers {
+  padding: 100px 0;
+  background: var(--secondary-cream);
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.offer-card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  transition: all 0.3s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-xl);
+}
+
+.offer-image {
+  position: relative;
+  height: 200px;
+}
+
+.offer-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.offer-discount {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  color: var(--white);
+  font-weight: 700;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+}
+
+.offer-content {
+  padding: 25px;
+}
+
+.offer-subtitle {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.offer-title {
+  font-size: 1.4rem;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.offer-description {
+  color: var(--gray);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.offer-code {
+  margin-bottom: 15px;
+}
+
+.code-label {
+  font-size: 0.85rem;
+  color: var(--gray);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.code-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 18px;
+  background: var(--secondary-cream);
+  border: 2px dashed var(--gray-light);
+  border-radius: var(--radius-md);
+}
+
+.code-text {
+  font-family: monospace;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--dark);
+  letter-spacing: 2px;
+}
+
+.copy-btn {
+  padding: 8px;
+  background: var(--gradient-primary);
+  color: var(--white);
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.copy-btn:hover {
+  transform: scale(1.1);
+}
+
+.offer-validity {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gray);
+  font-size: 0.9rem;
+  margin-bottom: 20px;
+}
+
+/* Weekly Deals */
+.weekly-deals {
+  padding: 100px 0;
+  background: var(--white);
+}
+
+.weekly-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 15px;
+}
+
+.weekly-card {
+  background: var(--secondary-cream);
+  border-radius: var(--radius-lg);
+  padding: 25px 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.weekly-card:hover {
+  background: var(--white);
+  box-shadow: var(--shadow-lg);
+}
+
+.weekly-card.today {
+  background: var(--gradient-primary);
+  color: var(--white);
+}
+
+.weekly-emoji {
+  font-size: 2.5rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.weekly-day {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+  color: var(--gray);
+}
+
+.weekly-card.today .weekly-day {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.weekly-offer {
+  font-size: 1rem;
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.weekly-card.today .weekly-offer {
+  color: var(--white);
+}
+
+.weekly-discount {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+.weekly-card.today .weekly-discount {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.today-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px 10px;
+  background: rgba(255, 255, 255, 0.3);
+  font-size: 0.7rem;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+}
+
+/* Loyalty Section */
+.loyalty-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, var(--dark) 0%, var(--dark-light) 100%);
+}
+
+.loyalty-section .section-label {
+  background: rgba(255, 107, 53, 0.2);
+}
+
+.loyalty-section .section-title {
+  color: var(--white);
+}
+
+.loyalty-section .section-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.loyalty-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.loyalty-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-lg);
+  padding: 35px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.loyalty-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-10px);
+}
+
+.loyalty-header {
+  margin-bottom: 25px;
+}
+
+.loyalty-header h3 {
+  font-size: 1.5rem;
+  color: var(--white);
+  margin: 15px 0 10px;
+}
+
+.loyalty-points {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.loyalty-benefits {
+  list-style: none;
+  text-align: left;
+}
+
+.loyalty-benefits li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.95rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.loyalty-benefits li:last-child {
+  border-bottom: none;
+}
+
+.loyalty-cta {
+  text-align: center;
+}
+
+/* Newsletter */
+.offers-newsletter {
+  padding: 80px 0;
+  background: var(--secondary-cream);
+}
+
+.newsletter-box {
+  background: var(--white);
+  border-radius: var(--radius-xl);
+  padding: 60px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.newsletter-icon {
+  color: var(--primary-orange);
+  margin-bottom: 25px;
+}
+
+.newsletter-box h2 {
+  font-size: 2rem;
+  color: var(--dark);
+  margin-bottom: 15px;
+}
+
+.newsletter-box p {
+  color: var(--gray);
+  font-size: 1.05rem;
+  margin-bottom: 30px;
+}
+
+.newsletter-box .newsletter-form {
+  display: flex;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto 20px;
+}
+
+.newsletter-box input {
+  flex: 1;
+  padding: 14px 20px;
+  border: 2px solid var(--gray-light);
+  border-radius: var(--radius-xl);
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.newsletter-box input:focus {
+  outline: none;
+  border-color: var(--primary-orange);
+}
+
+.newsletter-note {
+  font-size: 0.9rem;
+  color: var(--secondary-green);
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .weekly-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+
+  .flash-grid,
+  .offers-grid,
+  .loyalty-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .weekly-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .offers-hero {
+    padding: 150px 0 80px;
+  }
+
+  .flash-grid,
+  .offers-grid,
+  .loyalty-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .weekly-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .newsletter-box {
+    padding: 40px 25px;
+  }
+
+  .newsletter-box .newsletter-form {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .weekly-grid {
+    grid-template-columns: 1fr;
+  }
+}

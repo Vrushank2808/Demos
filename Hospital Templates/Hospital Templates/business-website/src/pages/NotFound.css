@@ -1,0 +1,125 @@
+/* Not Found Page */
+.notfound-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background: linear-gradient(135deg, var(--bg-light) 0%, white 50%, var(--primary-bg) 100%);
+}
+
+.notfound-content {
+    max-width: 600px;
+    text-align: center;
+}
+
+.notfound-code {
+    font-size: 10rem;
+    font-weight: 900;
+    line-height: 1;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+}
+
+.notfound-content h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.notfound-content>p {
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+/* Actions */
+.notfound-actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 3rem;
+}
+
+/* Quick Links */
+.notfound-links {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+}
+
+.notfound-links h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+}
+
+.links-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+}
+
+.links-grid a {
+    padding: 0.75rem 1rem;
+    background: var(--bg-light);
+    border-radius: var(--radius);
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.links-grid a:hover {
+    background: var(--primary-bg);
+    color: var(--primary);
+}
+
+/* Help */
+.notfound-help {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.notfound-help svg {
+    color: var(--primary);
+}
+
+.notfound-help a {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.notfound-help a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .notfound-code {
+        font-size: 6rem;
+    }
+
+    .notfound-content h1 {
+        font-size: 1.75rem;
+    }
+
+    .notfound-actions {
+        flex-direction: column;
+    }
+
+    .links-grid {
+        grid-template-columns: 1fr;
+    }
+}
